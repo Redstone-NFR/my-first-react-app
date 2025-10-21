@@ -1,0 +1,29 @@
+.header {
+  background: chocolate;
+  padding: 12px 0;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 30px;
+  margin: 0;
+}
+
+.nav {
+  display: flex;
+  gap: 12px;
+}
+
+.link {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: line-through;
+}

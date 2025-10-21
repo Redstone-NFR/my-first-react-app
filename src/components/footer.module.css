@@ -1,0 +1,21 @@
+.footer {
+  background: #0f172a;
+  color: #cbd5e1;
+}
+
+.container {
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.socials {
+  display: flex;
+  gap: 30px;
+}
+
+.link {
+  color: #ff8800;
+  text-decoration: none;
+}
